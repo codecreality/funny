@@ -1,0 +1,11 @@
+{
+    "schemaVersion": 1,
+    "authors": [],
+    "environment": "*",
+    "name": "funny",
+    "id": "funny",
+    "version": "1.0.0",
+    "description": "funny",
+    "icon": "logo.png",
+    "license": "All rights reserved"
+}

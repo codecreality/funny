@@ -1,0 +1,21 @@
+modLoader = 'lowcodefml'
+showAsResourcePack = false
+loaderVersion="[47,)"
+license="All rights reserved"
+
+[[mods]]
+modId="funny"
+displayName="funny"
+version="1.0.0"
+logoFile = "logo.png"
+logoBlur = false
+description='''
+funny
+'''
+
+[[dependencies.funny]]
+modId = "palladium"
+mandatory = true
+versionRange = ""
+ordering = "NONE"
+side = "BOTH"
